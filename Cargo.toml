@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = [
+  "contracts",
+  "contracts/shared",
+  "contracts/ttl-config",
+]
+exclude = ["contracts/patient-registry/benches"]
+
+# The remaining contract directories are retained as legacy source but are not
+# part of the VitaLedger submission workspace until their merge/API drift is
+# resolved independently.
+
+[workspace.lints.rust]
+unused_imports = "deny"
+
+[workspace.dependencies]
+soroban-sdk = "23"
+shared = { path = "contracts/shared" }
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true
+
+# For more information about this profile see https://soroban.stellar.org/docs/basic-tutorials/logging#cargotoml-profile
+[profile.release-with-logs]
+inherits = "release"
+debug-assertions = true

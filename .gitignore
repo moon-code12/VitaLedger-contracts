@@ -1,0 +1,46 @@
+# Rust's output directory
+target
+/target-pacs-test/
+
+# Local settings
+.soroban
+.stellar
+.venv/
+
+# IDE and editor files
+.agent
+.agents
+.cursor
+.windsurf
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.wasm
+*.optimized.wasm
+
+# Generated test snapshots are local debugging artifacts, not golden files
+test_snapshots
+
+# Coverage reports
+coverage
+*.profraw
+*.profdata
+cobertura.xml
+tarpaulin-report.html
+
+# CI/CD
+requirements.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+issue.md
+COMMIT.md

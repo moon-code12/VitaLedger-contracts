@@ -1,0 +1,26 @@
+[package]
+name = "imaging-radiology"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+shared = { workspace = true }
+hospital-registry = { path = "../hospital-registry" }
+provider-registry = { path = "../provider-registry" }
+healthcare-credentialing = { path = "../healthcare-credentialing" }
+access-control = { path = "../access-control" }
+ttl-config = { path = "../ttl-config" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+
+[features]
+testutils = ["soroban-sdk/testutils"]
+
+[lints]
+workspace = true

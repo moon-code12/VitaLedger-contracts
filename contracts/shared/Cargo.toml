@@ -1,0 +1,17 @@
+[package]
+lints = { workspace = true }
+name = "shared"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["lib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+regex = "1.10"
+soroban-sdk = { workspace = true, features = ["testutils"] }

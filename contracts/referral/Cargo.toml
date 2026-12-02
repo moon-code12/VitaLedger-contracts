@@ -1,0 +1,21 @@
+[package]
+lints = { workspace = true }
+name = "referral"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+testutils = ["soroban-sdk/testutils"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+shared = { workspace = true }
+ttl-config = { path = "../ttl-config" }
+
+[dev-dependencies]
+provider-registry = { path = "../provider-registry" }
+soroban-sdk = { workspace = true, features = ["testutils"] }

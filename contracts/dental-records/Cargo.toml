@@ -1,0 +1,19 @@
+[package]
+lints = { workspace = true }
+name = "dental-records"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+soroban-sdk = { workspace = true }
+shared = { workspace = true }
+ttl-config = { path = "../ttl-config" }
+
+[dev_dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+
+[features]
+testutils = ["soroban-sdk/testutils"]
+
+[lib]
+crate-type = ["cdylib", "rlib"]

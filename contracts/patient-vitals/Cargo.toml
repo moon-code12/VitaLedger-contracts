@@ -1,0 +1,11 @@
+[package]
+name = "patient-vitals"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+soroban-sdk = { workspace = true }
+ttl-config = { path = "../ttl-config" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }

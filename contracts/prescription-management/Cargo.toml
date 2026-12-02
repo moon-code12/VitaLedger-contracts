@@ -1,0 +1,17 @@
+[package]
+lints = { workspace = true }
+name = "prescription-management"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+shared = { workspace = true }
+ttl-config = { path = "../ttl-config" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
