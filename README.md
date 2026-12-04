@@ -1,11 +1,12 @@
 # VitaLedger contracts
-# Decentralized Healthcare System on Stellar
 
-A blockchain-based healthcare management system built with Soroban smart contracts on the Stellar network, enabling secure, transparent, and efficient healthcare data management.
+Soroban contracts for selected VitaLedger healthcare coordination workflows on Stellar.
 
 ## Overview
 
-This decentralized healthcare system leverages Stellar's Soroban smart contracts to provide a trustless, HIPAA-compliant solution for managing electronic health records (EHR), patient data, medical appointments, and healthcare provider interactions. The system ensures data privacy, interoperability, and patient sovereignty over personal health information.
+The verified default workspace provides patient registration and appointment workflows. Its scope is limited to the root `Contracts` package and the `shared` and `ttl-config` dependencies. Other contract directories are inherited legacy source and are not part of the verified submission workspace; see [SUBMISSION_SCOPE.md](./SUBMISSION_SCOPE.md).
+
+Do not store protected health information directly on the public ledger. This project has not been certified as HIPAA-compliant.
 
 ## Key Features
 
@@ -373,7 +374,9 @@ Run integration tests:
 cargo test --test integration_tests
 ```
 
-## Handsoff notes
+## Legacy contract issue notes
+
+The following issue references are inherited backlog notes for legacy contract directories. They are not GitHub issues in this repository or part of the verified default workspace.
 
 <!-- handsoff-issue-850 -->
 - #850: [allergy-tracking] Documented patient-deregistration deletion does not exist
